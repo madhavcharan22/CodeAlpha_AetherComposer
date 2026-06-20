@@ -1,0 +1,6 @@
+tensorflow>=2.13.0
+music21>=9.1.0
+numpy>=1.24.0
+flask>=3.0.0
+flask-cors>=4.0.0
+gdown>=5.1.0
